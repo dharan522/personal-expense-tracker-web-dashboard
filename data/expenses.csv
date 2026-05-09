@@ -1,0 +1,201 @@
+Date,Category,Amount,Payment_Method,Description
+2025-04-28,Shopping,3225,UPI,Bus Ticket
+2025-03-05,Food,596,Debit Card,Bus Ticket
+2025-05-04,Entertainment,3127,Cash,Books
+2025-03-19,Bills,2136,Credit Card,Movie
+2025-02-23,Bills,4295,Cash,Electricity Bill
+2025-02-02,Shopping,706,Cash,Movie
+2025-05-23,Entertainment,2004,Credit Card,Books
+2025-01-23,Food,4286,Credit Card,Groceries
+2025-02-20,Bills,1420,Debit Card,Movie
+2025-06-03,Shopping,2577,Debit Card,Movie
+2025-01-24,Bills,718,Credit Card,Lunch
+2025-06-17,Education,1847,Debit Card,Lunch
+2025-04-02,Shopping,327,Cash,Groceries
+2025-01-21,Education,1783,Debit Card,Movie
+2025-02-11,Education,4335,UPI,Medicine
+2025-04-25,Travel,2579,Cash,Books
+2025-01-02,Food,3591,UPI,Movie
+2025-04-24,Entertainment,4834,UPI,Books
+2025-04-12,Food,3557,UPI,Lunch
+2025-06-29,Health,4052,UPI,Bus Ticket
+2025-02-16,Health,2726,Debit Card,Movie
+2025-02-11,Entertainment,1805,Credit Card,Movie
+2025-03-10,Entertainment,1289,Credit Card,Books
+2025-05-24,Travel,4178,Debit Card,Medicine
+2025-05-26,Entertainment,4046,Cash,Bus Ticket
+2025-04-06,Shopping,3331,UPI,Books
+2025-02-26,Bills,130,Cash,Movie
+2025-01-14,Bills,2035,Debit Card,Lunch
+2025-05-15,Entertainment,1321,UPI,Lunch
+2025-03-12,Travel,3390,UPI,Books
+2025-05-22,Travel,4011,Debit Card,Electricity Bill
+2025-06-25,Education,4852,Cash,Lunch
+2025-01-27,Food,653,Credit Card,Medicine
+2025-06-14,Bills,3866,Credit Card,Bus Ticket
+2025-04-15,Entertainment,1926,Cash,Medicine
+2025-04-17,Travel,3446,Credit Card,Bus Ticket
+2025-04-16,Education,129,Credit Card,Books
+2025-01-14,Bills,2163,Cash,Bus Ticket
+2025-05-06,Food,3934,Cash,Movie
+2025-06-20,Shopping,462,Cash,Bus Ticket
+2025-06-03,Health,313,Debit Card,Movie
+2025-01-06,Bills,2812,UPI,Movie
+2025-06-13,Food,2204,Cash,Lunch
+2025-06-27,Food,659,Cash,Electricity Bill
+2025-06-17,Bills,692,Debit Card,Medicine
+2025-02-05,Bills,956,Debit Card,Electricity Bill
+2025-01-31,Education,1768,Cash,Lunch
+2025-06-28,Travel,2539,Credit Card,Lunch
+2025-02-22,Education,1220,Debit Card,Books
+2025-05-13,Bills,164,Credit Card,Electricity Bill
+2025-06-24,Entertainment,1798,Debit Card,Books
+2025-04-26,Health,1025,Cash,Lunch
+2025-04-16,Food,2580,Cash,Books
+2025-01-15,Shopping,3626,Cash,Medicine
+2025-01-25,Health,1833,Debit Card,Movie
+2025-06-18,Health,2138,Cash,Books
+2025-06-26,Food,1368,Debit Card,Medicine
+2025-02-15,Education,3032,Credit Card,Lunch
+2025-01-20,Education,1646,Debit Card,Books
+2025-01-05,Travel,609,Cash,Groceries
+2025-06-14,Travel,4303,Debit Card,Bus Ticket
+2025-03-29,Travel,2247,Credit Card,Movie
+2025-01-25,Food,3476,UPI,Bus Ticket
+2025-04-23,Education,2702,UPI,Electricity Bill
+2025-05-02,Shopping,665,UPI,Groceries
+2025-04-19,Travel,3247,Credit Card,Lunch
+2025-05-10,Travel,891,Debit Card,Medicine
+2025-04-23,Shopping,3162,UPI,Books
+2025-06-19,Entertainment,2441,Credit Card,Groceries
+2025-03-10,Health,1747,Debit Card,Medicine
+2025-04-24,Health,1327,UPI,Movie
+2025-02-16,Education,3017,Cash,Groceries
+2025-06-20,Entertainment,3029,Debit Card,Books
+2025-05-04,Shopping,4947,Credit Card,Books
+2025-02-13,Bills,3514,Credit Card,Medicine
+2025-05-10,Education,2380,Debit Card,Books
+2025-04-05,Entertainment,4979,Debit Card,Electricity Bill
+2025-05-12,Shopping,295,Debit Card,Electricity Bill
+2025-01-27,Education,2629,Credit Card,Medicine
+2025-06-22,Health,1236,Credit Card,Books
+2025-05-18,Food,4139,Debit Card,Books
+2025-02-16,Bills,3644,Debit Card,Groceries
+2025-01-18,Shopping,3317,UPI,Groceries
+2025-01-30,Travel,4989,Debit Card,Medicine
+2025-03-25,Entertainment,375,Cash,Books
+2025-02-02,Bills,1624,Debit Card,Bus Ticket
+2025-03-09,Education,3221,Credit Card,Medicine
+2025-04-18,Bills,3080,Debit Card,Books
+2025-03-17,Travel,3887,Debit Card,Groceries
+2025-06-02,Food,4406,Cash,Movie
+2025-01-07,Health,1433,Cash,Books
+2025-04-20,Education,2833,Credit Card,Electricity Bill
+2025-02-25,Bills,696,Credit Card,Books
+2025-04-03,Travel,2325,Debit Card,Bus Ticket
+2025-05-13,Entertainment,4167,UPI,Electricity Bill
+2025-03-08,Bills,1264,UPI,Electricity Bill
+2025-05-06,Food,2172,Cash,Bus Ticket
+2025-03-22,Health,3729,Debit Card,Lunch
+2025-06-27,Shopping,4405,Credit Card,Movie
+2025-03-17,Travel,3105,UPI,Books
+2025-04-28,Health,1127,Debit Card,Lunch
+2025-05-15,Entertainment,4463,Credit Card,Books
+2025-05-26,Entertainment,1053,Debit Card,Bus Ticket
+2025-05-16,Education,2512,Debit Card,Electricity Bill
+2025-01-11,Bills,4162,Credit Card,Lunch
+2025-03-23,Bills,742,Debit Card,Groceries
+2025-06-16,Education,1988,UPI,Movie
+2025-06-14,Entertainment,2107,Credit Card,Medicine
+2025-02-12,Entertainment,4995,Credit Card,Medicine
+2025-03-26,Food,122,Debit Card,Books
+2025-05-19,Entertainment,2020,UPI,Medicine
+2025-05-24,Travel,1913,Cash,Electricity Bill
+2025-04-27,Health,4689,UPI,Groceries
+2025-05-31,Shopping,3998,Cash,Bus Ticket
+2025-05-20,Bills,3341,UPI,Medicine
+2025-01-18,Education,4285,UPI,Groceries
+2025-05-30,Travel,853,UPI,Medicine
+2025-04-22,Bills,146,Debit Card,Medicine
+2025-02-09,Travel,2154,Credit Card,Medicine
+2025-03-07,Education,3764,UPI,Movie
+2025-04-16,Bills,3329,Credit Card,Books
+2025-01-14,Education,2567,UPI,Medicine
+2025-04-21,Bills,730,Cash,Electricity Bill
+2025-06-17,Travel,2960,Cash,Lunch
+2025-02-20,Travel,3554,Credit Card,Electricity Bill
+2025-05-18,Education,3916,Credit Card,Bus Ticket
+2025-06-03,Food,404,UPI,Movie
+2025-01-23,Education,3220,UPI,Bus Ticket
+2025-03-12,Education,667,UPI,Medicine
+2025-02-27,Travel,453,Cash,Lunch
+2025-02-26,Bills,4951,Debit Card,Groceries
+2025-01-15,Shopping,4152,Credit Card,Movie
+2025-01-21,Health,1755,UPI,Bus Ticket
+2025-03-04,Food,1770,Credit Card,Movie
+2025-02-03,Travel,3700,Debit Card,Medicine
+2025-04-08,Bills,3488,Debit Card,Groceries
+2025-06-16,Entertainment,1376,Debit Card,Groceries
+2025-01-30,Entertainment,3518,Debit Card,Movie
+2025-01-19,Bills,1951,Credit Card,Medicine
+2025-01-06,Entertainment,2179,Debit Card,Electricity Bill
+2025-06-23,Entertainment,2845,Credit Card,Movie
+2025-03-27,Education,1334,Credit Card,Medicine
+2025-02-05,Shopping,3520,Credit Card,Electricity Bill
+2025-02-03,Entertainment,1559,Cash,Bus Ticket
+2025-02-19,Health,4188,Credit Card,Medicine
+2025-04-04,Bills,4199,Credit Card,Medicine
+2025-03-24,Entertainment,276,Cash,Movie
+2025-01-27,Entertainment,4184,Credit Card,Bus Ticket
+2025-04-02,Entertainment,3254,Debit Card,Electricity Bill
+2025-04-22,Health,3660,Credit Card,Lunch
+2025-06-24,Bills,2799,UPI,Electricity Bill
+2025-04-20,Travel,3378,Debit Card,Medicine
+2025-03-28,Entertainment,4229,Debit Card,Lunch
+2025-01-12,Education,936,UPI,Movie
+2025-03-16,Travel,2411,Cash,Electricity Bill
+2025-02-13,Travel,3082,UPI,Medicine
+2025-01-21,Travel,4961,Cash,Books
+2025-05-22,Travel,4567,Debit Card,Groceries
+2025-05-15,Food,1002,Credit Card,Books
+2025-06-12,Bills,4406,UPI,Electricity Bill
+2025-02-07,Food,1572,UPI,Books
+2025-06-01,Bills,3823,Credit Card,Medicine
+2025-02-05,Health,1995,Credit Card,Books
+2025-06-14,Shopping,4753,Cash,Electricity Bill
+2025-03-23,Travel,1035,Credit Card,Medicine
+2025-06-23,Bills,2003,Credit Card,Movie
+2025-03-13,Travel,281,Cash,Movie
+2025-01-02,Travel,2705,Credit Card,Medicine
+2025-02-06,Entertainment,2967,UPI,Bus Ticket
+2025-04-23,Shopping,2742,Credit Card,Books
+2025-02-25,Health,879,Debit Card,Lunch
+2025-03-06,Health,4861,Credit Card,Medicine
+2025-02-08,Entertainment,3584,Debit Card,Electricity Bill
+2025-05-20,Travel,4823,Debit Card,Electricity Bill
+2025-03-15,Shopping,4163,Debit Card,Medicine
+2025-05-04,Travel,1684,Cash,Medicine
+2025-01-05,Food,4850,Credit Card,Electricity Bill
+2025-02-20,Food,444,Credit Card,Electricity Bill
+2025-06-17,Health,942,Cash,Books
+2025-02-01,Shopping,3942,UPI,Books
+2025-01-09,Education,4353,UPI,Groceries
+2025-03-15,Entertainment,4251,Credit Card,Electricity Bill
+2025-01-31,Travel,1935,UPI,Groceries
+2025-04-24,Travel,3287,Debit Card,Movie
+2025-05-02,Health,599,UPI,Lunch
+2025-01-17,Food,1561,UPI,Electricity Bill
+2025-06-09,Food,4082,UPI,Movie
+2025-01-01,Health,4604,Debit Card,Lunch
+2025-03-05,Travel,2397,UPI,Groceries
+2025-04-01,Shopping,1306,UPI,Medicine
+2025-06-18,Health,2871,UPI,Bus Ticket
+2025-03-04,Bills,4895,Debit Card,Lunch
+2025-05-15,Entertainment,4375,UPI,Bus Ticket
+2025-02-11,Health,1880,UPI,Movie
+2025-05-01,Bills,3701,Credit Card,Electricity Bill
+2025-06-09,Bills,3603,Cash,Movie
+2025-04-26,Health,3821,Debit Card,Electricity Bill
+2025-02-15,Bills,2287,Credit Card,Electricity Bill
+2025-01-11,Bills,818,UPI,Movie
+2025-05-13,Travel,1869,Credit Card,Movie
